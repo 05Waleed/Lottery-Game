@@ -1,0 +1,65 @@
+.lottery-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: radial-gradient(circle at top, #3a3a3a 0%, #111 100%);
+  color: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+  width: 380px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.lottery-title {
+  font-size: 2.2rem;
+  color: #ffdf5d;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 10px #ffdf5d, 0 0 20px #ffdf5d;
+}
+
+.lottery-button {
+  margin-top: 1.5rem;
+  padding: 0.8em 1.5em;
+  font-size: 1.2rem;
+  background: linear-gradient(45deg, #ff006e, #ffbe0b);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.lottery-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ffbe0b;
+}
+
+.lottery-result {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-top: 1rem;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.lottery-result.show {
+  opacity: 1;
+}
+
+.lottery-result.win {
+  color: #4eff84;
+  text-shadow: 0 0 10px #4eff84;
+}
+
+.lottery-result.lose {
+  color: #ff4e4e;
+  text-shadow: 0 0 10px #ff4e4e;
+}
+
+.lottery-info {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
